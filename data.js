@@ -74,15 +74,15 @@ window.HUBUBAT = {
     {
       "id": "usdtry",
       "label": "USD/TRY",
-      "value": 50.8857,
+      "value": 50.9912,
       "decimals": 2,
       "unit": "",
-      "secondary": { "label": "EUR/TRY", "value": 55.0242, "decimals": 2 },
-      "asOf": "2026-12-03T23:34:00+03:00",
+      "secondary": { "label": "EUR/TRY", "value": 55.2293, "decimals": 2 },
+      "asOf": "2026-12-04T21:59:00+03:00",
       "cadence": "gunluk",
-      "checked": "2026-12-03T23:34:00+03:00",
+      "checked": "2026-12-04T21:59:00+03:00",
       "src": [23, 24],
-      "sub": "TCMB gösterge 3 Ara 15:30: 50,84",
+      "sub": "TCMB gösterge 4 Ara 15:30: 50,85",
       "asOfNote": "piyasa"
     },
     {
@@ -111,24 +111,23 @@ window.HUBUBAT = {
       "asOfNote": "16.11–22.11 haftası",
       "cadence": "haftalik",
       "maxAge": 14,
-      "checked": "2026-12-03T23:34:00+03:00",
+      "checked": "2026-12-04T21:59:00+03:00",
       "src": [30],
       "base": { "value": 229.02, "label": "15 Kas 09.11–15.11 haftası fiyatına göre" }
     },
     {
       "id": "konya_wheat",
       "label": "Konya TB · 1. grup kırmızı sert",
-      "value": 21669,
+      "value": 21502,
       "decimals": 0,
       "unit": "TL/t",
       "fx": "usdtry",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "asOfNote": "borsa ortalaması",
       "cadence": "gunluk",
-      "checked": "2026-12-03T23:34:00+03:00",
+      "checked": "2026-12-04T21:59:00+03:00",
       "src": [29],
-      "sub": "1. grup beyaz sert 22.711 · 2. grup kırmızı sert 19.853",
-      "base": { "value": 20808, "label": "1 Ara borsa ortalaması fiyatına göre" }
+      "base": { "value": 21669, "label": "2 Ara borsa ortalaması fiyatına göre" }
     },
     {
       "id": "tmo_sell",
@@ -299,7 +298,7 @@ window.HUBUBAT = {
     "cadence": "haftalik",
     "maxAge": 10,
     "asOf": "2026-11-24",
-    "checked": "2026-12-03T23:34:00+03:00",
+    "checked": "2026-12-04T21:59:00+03:00",
     "src": [25],
     "rows": [
       {
@@ -553,8 +552,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 29,
-      "latest": "2026-12-02",
-      "lastChecked": "2026-12-03T23:34:00+03:00"
+      "latest": "2026-12-03",
+      "lastChecked": "2026-12-04T21:59:00+03:00"
     },
     {
       "name": "AB Komisyonu tarım veri portalı",
@@ -566,7 +565,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 30,
       "latest": "2026-11-22",
-      "lastChecked": "2026-12-03T23:34:00+03:00"
+      "lastChecked": "2026-12-04T21:59:00+03:00"
     },
     {
       "name": "TMO duyuruları",
@@ -601,8 +600,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 24,
-      "latest": "2026-12-03",
-      "lastChecked": "2026-12-03T23:34:00+03:00"
+      "latest": "2026-12-04",
+      "lastChecked": "2026-12-04T21:59:00+03:00"
     },
     {
       "name": "Coinbase kur API",
@@ -613,8 +612,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 23,
-      "latest": "2026-12-03T23:34:00+03:00",
-      "lastChecked": "2026-12-03T23:34:00+03:00"
+      "latest": "2026-12-04T21:59:00+03:00",
+      "lastChecked": "2026-12-04T21:59:00+03:00"
     },
     {
       "name": "CFTC Commitments of Traders",
@@ -626,7 +625,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 25,
       "latest": "2026-11-24",
-      "lastChecked": "2026-12-03T23:34:00+03:00"
+      "lastChecked": "2026-12-04T21:59:00+03:00"
     },
     {
       "name": "Sektör haberleri (Baird Maritime, Fastmarkets)",
@@ -1048,13 +1047,13 @@ window.HUBUBAT = {
       "id": 23,
       "title": "Coinbase döviz kurları API (piyasa kuru)",
       "url": "https://api.coinbase.com/v2/exchange-rates?currency=USD",
-      "published": "2026-12-03"
+      "published": "2026-12-04"
     },
     {
       "id": 24,
       "title": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "published": "2026-12-03"
+      "published": "2026-12-04"
     },
     {
       "id": 25,
@@ -1072,7 +1071,7 @@ window.HUBUBAT = {
       "id": 29,
       "title": "Konya Ticaret Borsası: günlük bülten",
       "url": "https://www.ktb.org.tr/",
-      "published": "2026-12-02"
+      "published": "2026-12-03"
     },
     {
       "id": 30,
