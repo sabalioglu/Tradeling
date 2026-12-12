@@ -74,15 +74,15 @@ window.HUBUBAT = {
     {
       "id": "usdtry",
       "label": "USD/TRY",
-      "value": 51.2062,
+      "value": 51.1812,
       "decimals": 2,
       "unit": "",
-      "secondary": { "label": "EUR/TRY", "value": 55.4892, "decimals": 2 },
-      "asOf": "2026-12-11T13:21:00+03:00",
+      "secondary": { "label": "EUR/TRY", "value": 55.1938, "decimals": 2 },
+      "asOf": "2026-12-12T13:34:00+03:00",
       "cadence": "gunluk",
-      "checked": "2026-12-11T13:21:00+03:00",
+      "checked": "2026-12-12T13:34:00+03:00",
       "src": [23, 24],
-      "sub": "TCMB gösterge 10 Ara 15:30: 51,05",
+      "sub": "TCMB gösterge 11 Ara 15:30: 51,06",
       "asOfNote": "piyasa"
     },
     {
@@ -111,24 +111,24 @@ window.HUBUBAT = {
       "asOfNote": "23.11–29.11 haftası",
       "cadence": "haftalik",
       "maxAge": 14,
-      "checked": "2026-12-11T13:21:00+03:00",
+      "checked": "2026-12-12T13:34:00+03:00",
       "src": [30],
       "base": { "value": 239.22, "label": "22 Kas 16.11–22.11 haftası fiyatına göre" }
     },
     {
       "id": "konya_wheat",
       "label": "Konya TB · 1. grup kırmızı sert",
-      "value": 21044,
+      "value": 21053,
       "decimals": 0,
       "unit": "TL/t",
       "fx": "usdtry",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "asOfNote": "borsa ortalaması",
       "cadence": "gunluk",
-      "checked": "2026-12-11T13:21:00+03:00",
+      "checked": "2026-12-12T13:34:00+03:00",
       "src": [29],
-      "base": { "value": 20918, "label": "9 Ara borsa ortalaması fiyatına göre" },
-      "sub": "1. grup beyaz sert 20.469 · 2. grup kırmızı sert 19.909"
+      "base": { "value": 21044, "label": "10 Ara borsa ortalaması fiyatına göre" },
+      "sub": "1. grup beyaz sert 22.785 · 2. grup kırmızı sert 19.607"
     },
     {
       "id": "tmo_sell",
@@ -298,45 +298,45 @@ window.HUBUBAT = {
     "source": "CFTC COT · managed money",
     "cadence": "haftalik",
     "maxAge": 10,
-    "asOf": "2026-12-01",
-    "checked": "2026-12-11T13:21:00+03:00",
+    "asOf": "2026-12-08",
+    "checked": "2026-12-12T13:34:00+03:00",
     "src": [25],
     "rows": [
       {
         "label": "CBOT buğday (SRW)",
         "code": "001602",
-        "long": 90375,
-        "short": 174294,
-        "changeLong": 2148,
-        "changeShort": 3930,
-        "oi": 483359
+        "long": 97946,
+        "short": 174575,
+        "changeLong": 7571,
+        "changeShort": 281,
+        "oi": 512442
       },
       {
         "label": "KC buğday (HRW)",
         "code": "001612",
-        "long": 51060,
-        "short": 82480,
-        "changeLong": -3353,
-        "changeShort": 3910,
-        "oi": 296625
+        "long": 54248,
+        "short": 90425,
+        "changeLong": 3188,
+        "changeShort": 7945,
+        "oi": 294419
       },
       {
         "label": "CBOT mısır",
         "code": "002602",
-        "long": 228657,
-        "short": 314082,
-        "changeLong": 1258,
-        "changeShort": 13846,
-        "oi": 1804092
+        "long": 207471,
+        "short": 321209,
+        "changeLong": -21186,
+        "changeShort": 7127,
+        "oi": 1804157
       },
       {
         "label": "CBOT soya",
         "code": "005602",
-        "long": 177551,
-        "short": 31204,
-        "changeLong": 7867,
-        "changeShort": -10790,
-        "oi": 1005401
+        "long": 170638,
+        "short": 36734,
+        "changeLong": -6913,
+        "changeShort": 5530,
+        "oi": 998929
       }
     ]
   },
@@ -553,8 +553,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 29,
-      "latest": "2026-12-10",
-      "lastChecked": "2026-12-11T13:21:00+03:00"
+      "latest": "2026-12-11",
+      "lastChecked": "2026-12-12T13:34:00+03:00"
     },
     {
       "name": "AB Komisyonu tarım veri portalı",
@@ -566,7 +566,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 30,
       "latest": "2026-11-29",
-      "lastChecked": "2026-12-11T13:21:00+03:00"
+      "lastChecked": "2026-12-12T13:34:00+03:00"
     },
     {
       "name": "TMO duyuruları",
@@ -601,8 +601,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 24,
-      "latest": "2026-12-10",
-      "lastChecked": "2026-12-11T13:21:00+03:00"
+      "latest": "2026-12-11",
+      "lastChecked": "2026-12-12T13:34:00+03:00"
     },
     {
       "name": "Coinbase kur API",
@@ -613,8 +613,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 23,
-      "latest": "2026-12-11T13:21:00+03:00",
-      "lastChecked": "2026-12-11T13:21:00+03:00"
+      "latest": "2026-12-12T13:34:00+03:00",
+      "lastChecked": "2026-12-12T13:34:00+03:00"
     },
     {
       "name": "CFTC Commitments of Traders",
@@ -625,8 +625,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz, kamu verisi",
       "status": "used",
       "ref": 25,
-      "latest": "2026-12-01",
-      "lastChecked": "2026-12-11T13:21:00+03:00"
+      "latest": "2026-12-08",
+      "lastChecked": "2026-12-12T13:34:00+03:00"
     },
     {
       "name": "Sektör haberleri (Baird Maritime, Fastmarkets)",
@@ -1048,19 +1048,19 @@ window.HUBUBAT = {
       "id": 23,
       "title": "Coinbase döviz kurları API (piyasa kuru)",
       "url": "https://api.coinbase.com/v2/exchange-rates?currency=USD",
-      "published": "2026-12-11"
+      "published": "2026-12-12"
     },
     {
       "id": 24,
       "title": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "published": "2026-12-10"
+      "published": "2026-12-11"
     },
     {
       "id": 25,
       "title": "CFTC: Commitments of Traders, disaggregated futures-only",
       "url": "https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy",
-      "published": "2026-12-04"
+      "published": "2026-12-11"
     },
     {
       "id": 28,
@@ -1072,7 +1072,7 @@ window.HUBUBAT = {
       "id": 29,
       "title": "Konya Ticaret Borsası: günlük bülten",
       "url": "https://www.ktb.org.tr/",
-      "published": "2026-12-10"
+      "published": "2026-12-11"
     },
     {
       "id": 30,
