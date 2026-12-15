@@ -74,15 +74,15 @@ window.HUBUBAT = {
     {
       "id": "usdtry",
       "label": "USD/TRY",
-      "value": 51.2423,
+      "value": 51.2572,
       "decimals": 2,
       "unit": "",
-      "secondary": { "label": "EUR/TRY", "value": 55.0412, "decimals": 2 },
-      "asOf": "2026-12-15T13:19:00+03:00",
+      "secondary": { "label": "EUR/TRY", "value": 55.1119, "decimals": 2 },
+      "asOf": "2026-12-15T17:59:00+03:00",
       "cadence": "gunluk",
-      "checked": "2026-12-15T13:19:00+03:00",
+      "checked": "2026-12-15T17:59:00+03:00",
       "src": [23, 24],
-      "sub": "TCMB gösterge 14 Ara 15:30: 51,18",
+      "sub": "TCMB gösterge 15 Ara 15:30: 51,21",
       "asOfNote": "piyasa"
     },
     {
@@ -111,7 +111,7 @@ window.HUBUBAT = {
       "asOfNote": "23.11–29.11 haftası",
       "cadence": "haftalik",
       "maxAge": 14,
-      "checked": "2026-12-15T13:19:00+03:00",
+      "checked": "2026-12-15T17:59:00+03:00",
       "src": [30],
       "base": { "value": 239.22, "label": "22 Kas 16.11–22.11 haftası fiyatına göre" }
     },
@@ -125,7 +125,7 @@ window.HUBUBAT = {
       "asOf": "2026-12-14",
       "asOfNote": "borsa ortalaması",
       "cadence": "gunluk",
-      "checked": "2026-12-15T13:19:00+03:00",
+      "checked": "2026-12-15T17:59:00+03:00",
       "src": [29],
       "base": { "value": 21053, "label": "11 Ara borsa ortalaması fiyatına göre" },
       "sub": "1. grup beyaz sert 21.871"
@@ -299,7 +299,7 @@ window.HUBUBAT = {
     "cadence": "haftalik",
     "maxAge": 10,
     "asOf": "2026-12-08",
-    "checked": "2026-12-15T13:19:00+03:00",
+    "checked": "2026-12-15T17:59:00+03:00",
     "src": [25],
     "rows": [
       {
@@ -554,7 +554,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 29,
       "latest": "2026-12-14",
-      "lastChecked": "2026-12-15T13:19:00+03:00"
+      "lastChecked": "2026-12-15T17:59:00+03:00"
     },
     {
       "name": "AB Komisyonu tarım veri portalı",
@@ -566,7 +566,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 30,
       "latest": "2026-11-29",
-      "lastChecked": "2026-12-15T13:19:00+03:00"
+      "lastChecked": "2026-12-15T17:59:00+03:00"
     },
     {
       "name": "TMO duyuruları",
@@ -601,8 +601,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 24,
-      "latest": "2026-12-14",
-      "lastChecked": "2026-12-15T13:19:00+03:00"
+      "latest": "2026-12-15",
+      "lastChecked": "2026-12-15T17:59:00+03:00"
     },
     {
       "name": "Coinbase kur API",
@@ -613,8 +613,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 23,
-      "latest": "2026-12-15T13:19:00+03:00",
-      "lastChecked": "2026-12-15T13:19:00+03:00"
+      "latest": "2026-12-15T17:59:00+03:00",
+      "lastChecked": "2026-12-15T17:59:00+03:00"
     },
     {
       "name": "CFTC Commitments of Traders",
@@ -626,7 +626,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 25,
       "latest": "2026-12-08",
-      "lastChecked": "2026-12-15T13:19:00+03:00"
+      "lastChecked": "2026-12-15T17:59:00+03:00"
     },
     {
       "name": "Sektör haberleri (Baird Maritime, Fastmarkets)",
@@ -1054,7 +1054,7 @@ window.HUBUBAT = {
       "id": 24,
       "title": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "published": "2026-12-14"
+      "published": "2026-12-15"
     },
     {
       "id": 25,
