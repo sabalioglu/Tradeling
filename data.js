@@ -74,15 +74,15 @@ window.HUBUBAT = {
     {
       "id": "usdtry",
       "label": "USD/TRY",
-      "value": 51.4657,
+      "value": 51.6271,
       "decimals": 2,
       "unit": "",
-      "secondary": { "label": "EUR/TRY", "value": 55.0815, "decimals": 2 },
-      "asOf": "2026-12-22T22:38:00+03:00",
+      "secondary": { "label": "EUR/TRY", "value": 55.2847, "decimals": 2 },
+      "asOf": "2026-12-24T20:13:00+03:00",
       "cadence": "gunluk",
-      "checked": "2026-12-22T22:38:00+03:00",
+      "checked": "2026-12-24T20:13:00+03:00",
       "src": [23, 24],
-      "sub": "TCMB gösterge 22 Ara 15:30: 51,42",
+      "sub": "TCMB gösterge 24 Ara 15:30: 51,46",
       "asOfNote": "piyasa"
     },
     {
@@ -102,33 +102,33 @@ window.HUBUBAT = {
     {
       "id": "eu_wheat",
       "label": "AB buğdayı · Rouen fiziki",
-      "value": 239.65,
+      "value": 241.95,
       "decimals": 2,
       "unit": "€/t",
       "eur": true,
       "spread": { "kpi": "ru_fob", "label": "Rus Baltık FOB ile fark" },
-      "asOf": "2026-12-13",
-      "asOfNote": "07.12–13.12 haftası",
+      "asOf": "2026-12-20",
+      "asOfNote": "14.12–20.12 haftası",
       "cadence": "haftalik",
       "maxAge": 14,
-      "checked": "2026-12-22T22:38:00+03:00",
+      "checked": "2026-12-24T20:13:00+03:00",
       "src": [30],
-      "base": { "value": 240.92, "label": "29 Kas 23.11–29.11 haftası fiyatına göre" }
+      "base": { "value": 239.65, "label": "13 Ara 07.12–13.12 haftası fiyatına göre" }
     },
     {
       "id": "konya_wheat",
       "label": "Konya TB · 1. grup kırmızı sert",
-      "value": 21557,
+      "value": 20922,
       "decimals": 0,
       "unit": "TL/t",
       "fx": "usdtry",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-23",
       "asOfNote": "borsa ortalaması",
       "cadence": "gunluk",
-      "checked": "2026-12-22T22:38:00+03:00",
+      "checked": "2026-12-24T20:13:00+03:00",
       "src": [29],
-      "base": { "value": 20457, "label": "18 Ara borsa ortalaması fiyatına göre" },
-      "sub": "1. grup beyaz sert 24.002 · 2. grup kırmızı sert 20.742"
+      "base": { "value": 21557, "label": "21 Ara borsa ortalaması fiyatına göre" },
+      "sub": "1. grup beyaz sert 23.752 · 2. grup kırmızı sert 19.756"
     },
     {
       "id": "tmo_sell",
@@ -298,45 +298,45 @@ window.HUBUBAT = {
     "source": "CFTC COT · managed money",
     "cadence": "haftalik",
     "maxAge": 10,
-    "asOf": "2026-12-16",
-    "checked": "2026-12-22T22:38:00+03:00",
+    "asOf": "2026-12-21",
+    "checked": "2026-12-24T20:13:00+03:00",
     "src": [25],
     "rows": [
       {
         "label": "CBOT buğday (SRW)",
         "code": "001602",
-        "long": 109175,
-        "short": 190640,
-        "changeLong": -2612,
-        "changeShort": 3335,
-        "oi": 549926
+        "long": 108249,
+        "short": 186897,
+        "changeLong": -926,
+        "changeShort": -3743,
+        "oi": 553986
       },
       {
         "label": "KC buğday (HRW)",
         "code": "001612",
-        "long": 51746,
-        "short": 92566,
-        "changeLong": -1420,
-        "changeShort": 2422,
-        "oi": 292403
+        "long": 48515,
+        "short": 93736,
+        "changeLong": -3231,
+        "changeShort": 1170,
+        "oi": 298559
       },
       {
         "label": "CBOT mısır",
         "code": "002602",
-        "long": 199841,
-        "short": 386031,
-        "changeLong": -3796,
-        "changeShort": 32795,
-        "oi": 1850368
+        "long": 203000,
+        "short": 408852,
+        "changeLong": 3159,
+        "changeShort": 22821,
+        "oi": 1866259
       },
       {
         "label": "CBOT soya",
         "code": "005602",
-        "long": 166299,
-        "short": 41917,
-        "changeLong": -5000,
-        "changeShort": 8638,
-        "oi": 1001737
+        "long": 172387,
+        "short": 34564,
+        "changeLong": 6088,
+        "changeShort": -7353,
+        "oi": 976610
       }
     ]
   },
@@ -553,8 +553,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 29,
-      "latest": "2026-12-21",
-      "lastChecked": "2026-12-22T22:38:00+03:00"
+      "latest": "2026-12-23",
+      "lastChecked": "2026-12-24T20:13:00+03:00"
     },
     {
       "name": "AB Komisyonu tarım veri portalı",
@@ -565,8 +565,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz, CC BY 4.0",
       "status": "used",
       "ref": 30,
-      "latest": "2026-12-13",
-      "lastChecked": "2026-12-22T22:38:00+03:00"
+      "latest": "2026-12-20",
+      "lastChecked": "2026-12-24T20:13:00+03:00"
     },
     {
       "name": "TMO duyuruları",
@@ -601,8 +601,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 24,
-      "latest": "2026-12-22",
-      "lastChecked": "2026-12-22T22:38:00+03:00"
+      "latest": "2026-12-24",
+      "lastChecked": "2026-12-24T20:13:00+03:00"
     },
     {
       "name": "Coinbase kur API",
@@ -613,8 +613,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 23,
-      "latest": "2026-12-22T22:38:00+03:00",
-      "lastChecked": "2026-12-22T22:38:00+03:00"
+      "latest": "2026-12-24T20:13:00+03:00",
+      "lastChecked": "2026-12-24T20:13:00+03:00"
     },
     {
       "name": "CFTC Commitments of Traders",
@@ -625,8 +625,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz, kamu verisi",
       "status": "used",
       "ref": 25,
-      "latest": "2026-12-16",
-      "lastChecked": "2026-12-22T22:38:00+03:00"
+      "latest": "2026-12-21",
+      "lastChecked": "2026-12-24T20:13:00+03:00"
     },
     {
       "name": "Sektör haberleri (Baird Maritime, Fastmarkets)",
@@ -1048,19 +1048,19 @@ window.HUBUBAT = {
       "id": 23,
       "title": "Coinbase döviz kurları API (piyasa kuru)",
       "url": "https://api.coinbase.com/v2/exchange-rates?currency=USD",
-      "published": "2026-12-22"
+      "published": "2026-12-24"
     },
     {
       "id": 24,
       "title": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "published": "2026-12-22"
+      "published": "2026-12-24"
     },
     {
       "id": 25,
       "title": "CFTC: Commitments of Traders, disaggregated futures-only",
       "url": "https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy",
-      "published": "2026-12-19"
+      "published": "2026-12-24"
     },
     {
       "id": 28,
@@ -1072,13 +1072,13 @@ window.HUBUBAT = {
       "id": 29,
       "title": "Konya Ticaret Borsası: günlük bülten",
       "url": "https://www.ktb.org.tr/",
-      "published": "2026-12-21"
+      "published": "2026-12-23"
     },
     {
       "id": 30,
       "title": "AB Komisyonu tarım veri portalı: Fransa değirmenlik buğdayı, Rouen (limana teslim)",
       "url": "https://agridata.ec.europa.eu/extensions/DataPortal/cereals.html",
-      "published": "2026-12-17"
+      "published": "2026-12-24"
     },
     {
       "id": 31,
