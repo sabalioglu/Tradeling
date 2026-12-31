@@ -74,13 +74,13 @@ window.HUBUBAT = {
     {
       "id": "usdtry",
       "label": "USD/TRY",
-      "value": 51.8361,
+      "value": 51.8379,
       "decimals": 2,
       "unit": "",
-      "secondary": { "label": "EUR/TRY", "value": 54.6642, "decimals": 2 },
-      "asOf": "2026-12-31T20:50:00+03:00",
+      "secondary": { "label": "EUR/TRY", "value": 54.6501, "decimals": 2 },
+      "asOf": "2026-12-31T23:14:00+03:00",
       "cadence": "gunluk",
-      "checked": "2026-12-31T20:50:00+03:00",
+      "checked": "2026-12-31T23:14:00+03:00",
       "src": [23, 24],
       "sub": "TCMB gösterge 31 Ara 15:30: 51,65",
       "asOfNote": "piyasa"
@@ -111,7 +111,7 @@ window.HUBUBAT = {
       "asOfNote": "14.12–20.12 haftası",
       "cadence": "haftalik",
       "maxAge": 14,
-      "checked": "2026-12-31T20:50:00+03:00",
+      "checked": "2026-12-31T23:14:00+03:00",
       "src": [30],
       "base": { "value": 239.65, "label": "13 Ara 07.12–13.12 haftası fiyatına göre" }
     },
@@ -299,7 +299,7 @@ window.HUBUBAT = {
     "cadence": "haftalik",
     "maxAge": 10,
     "asOf": "2026-12-28",
-    "checked": "2026-12-31T20:50:00+03:00",
+    "checked": "2026-12-31T23:14:00+03:00",
     "src": [25],
     "rows": [
       {
@@ -566,7 +566,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 30,
       "latest": "2026-12-20",
-      "lastChecked": "2026-12-31T20:50:00+03:00"
+      "lastChecked": "2026-12-31T23:14:00+03:00"
     },
     {
       "name": "TMO duyuruları",
@@ -602,7 +602,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 24,
       "latest": "2026-12-31",
-      "lastChecked": "2026-12-31T20:50:00+03:00"
+      "lastChecked": "2026-12-31T23:14:00+03:00"
     },
     {
       "name": "Coinbase kur API",
@@ -613,8 +613,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 23,
-      "latest": "2026-12-31T20:50:00+03:00",
-      "lastChecked": "2026-12-31T20:50:00+03:00"
+      "latest": "2026-12-31T23:14:00+03:00",
+      "lastChecked": "2026-12-31T23:14:00+03:00"
     },
     {
       "name": "CFTC Commitments of Traders",
@@ -626,7 +626,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 25,
       "latest": "2026-12-28",
-      "lastChecked": "2026-12-31T20:50:00+03:00"
+      "lastChecked": "2026-12-31T23:14:00+03:00"
     },
     {
       "name": "Sektör haberleri (Baird Maritime, Fastmarkets)",
