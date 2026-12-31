@@ -74,15 +74,15 @@ window.HUBUBAT = {
     {
       "id": "usdtry",
       "label": "USD/TRY",
-      "value": 51.7085,
+      "value": 51.8361,
       "decimals": 2,
       "unit": "",
-      "secondary": { "label": "EUR/TRY", "value": 54.806, "decimals": 2 },
-      "asOf": "2026-12-30T20:38:00+03:00",
+      "secondary": { "label": "EUR/TRY", "value": 54.6642, "decimals": 2 },
+      "asOf": "2026-12-31T20:50:00+03:00",
       "cadence": "gunluk",
-      "checked": "2026-12-30T20:38:00+03:00",
+      "checked": "2026-12-31T20:50:00+03:00",
       "src": [23, 24],
-      "sub": "TCMB gösterge 30 Ara 15:30: 51,65",
+      "sub": "TCMB gösterge 31 Ara 15:30: 51,65",
       "asOfNote": "piyasa"
     },
     {
@@ -111,7 +111,7 @@ window.HUBUBAT = {
       "asOfNote": "14.12–20.12 haftası",
       "cadence": "haftalik",
       "maxAge": 14,
-      "checked": "2026-12-30T20:38:00+03:00",
+      "checked": "2026-12-31T20:50:00+03:00",
       "src": [30],
       "base": { "value": 239.65, "label": "13 Ara 07.12–13.12 haftası fiyatına göre" }
     },
@@ -298,45 +298,45 @@ window.HUBUBAT = {
     "source": "CFTC COT · managed money",
     "cadence": "haftalik",
     "maxAge": 10,
-    "asOf": "2026-12-21",
-    "checked": "2026-12-30T20:38:00+03:00",
+    "asOf": "2026-12-28",
+    "checked": "2026-12-31T20:50:00+03:00",
     "src": [25],
     "rows": [
       {
         "label": "CBOT buğday (SRW)",
         "code": "001602",
-        "long": 108249,
-        "short": 186897,
-        "changeLong": -926,
-        "changeShort": -3743,
-        "oi": 553986
+        "long": 109733,
+        "short": 188728,
+        "changeLong": 1484,
+        "changeShort": 1831,
+        "oi": 555824
       },
       {
         "label": "KC buğday (HRW)",
         "code": "001612",
-        "long": 48515,
-        "short": 93736,
-        "changeLong": -3231,
-        "changeShort": 1170,
-        "oi": 298559
+        "long": 48684,
+        "short": 98085,
+        "changeLong": 169,
+        "changeShort": 4349,
+        "oi": 298057
       },
       {
         "label": "CBOT mısır",
         "code": "002602",
-        "long": 203000,
-        "short": 408852,
-        "changeLong": 3159,
-        "changeShort": 22821,
-        "oi": 1866259
+        "long": 185635,
+        "short": 434939,
+        "changeLong": -17365,
+        "changeShort": 26087,
+        "oi": 1856045
       },
       {
         "label": "CBOT soya",
         "code": "005602",
-        "long": 172387,
-        "short": 34564,
-        "changeLong": 6088,
-        "changeShort": -7353,
-        "oi": 976610
+        "long": 155833,
+        "short": 47468,
+        "changeLong": -16554,
+        "changeShort": 12904,
+        "oi": 907287
       }
     ]
   },
@@ -566,7 +566,7 @@ window.HUBUBAT = {
       "status": "used",
       "ref": 30,
       "latest": "2026-12-20",
-      "lastChecked": "2026-12-30T20:38:00+03:00"
+      "lastChecked": "2026-12-31T20:50:00+03:00"
     },
     {
       "name": "TMO duyuruları",
@@ -601,8 +601,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 24,
-      "latest": "2026-12-30",
-      "lastChecked": "2026-12-30T20:38:00+03:00"
+      "latest": "2026-12-31",
+      "lastChecked": "2026-12-31T20:50:00+03:00"
     },
     {
       "name": "Coinbase kur API",
@@ -613,8 +613,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz",
       "status": "used",
       "ref": 23,
-      "latest": "2026-12-30T20:38:00+03:00",
-      "lastChecked": "2026-12-30T20:38:00+03:00"
+      "latest": "2026-12-31T20:50:00+03:00",
+      "lastChecked": "2026-12-31T20:50:00+03:00"
     },
     {
       "name": "CFTC Commitments of Traders",
@@ -625,8 +625,8 @@ window.HUBUBAT = {
       "cost": "Ücretsiz, kamu verisi",
       "status": "used",
       "ref": 25,
-      "latest": "2026-12-21",
-      "lastChecked": "2026-12-30T20:38:00+03:00"
+      "latest": "2026-12-28",
+      "lastChecked": "2026-12-31T20:50:00+03:00"
     },
     {
       "name": "Sektör haberleri (Baird Maritime, Fastmarkets)",
@@ -1048,19 +1048,19 @@ window.HUBUBAT = {
       "id": 23,
       "title": "Coinbase döviz kurları API (piyasa kuru)",
       "url": "https://api.coinbase.com/v2/exchange-rates?currency=USD",
-      "published": "2026-12-30"
+      "published": "2026-12-31"
     },
     {
       "id": 24,
       "title": "TCMB gösterge niteliğindeki döviz kurları",
       "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
-      "published": "2026-12-30"
+      "published": "2026-12-31"
     },
     {
       "id": 25,
       "title": "CFTC: Commitments of Traders, disaggregated futures-only",
       "url": "https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy",
-      "published": "2026-12-24"
+      "published": "2026-12-31"
     },
     {
       "id": 28,
